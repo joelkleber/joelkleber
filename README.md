@@ -1,24 +1,22 @@
-# Joel Kleber
+# Hi, I'm Joel 👋
 
-I build free AI skills for marketers. Each one is a ready-made folder of instructions and references that Claude (and other AI agents) can load, so the agent does a specific marketing job properly every time.
+**CMO of [Jim's Group](https://www.jims.net)** and founder of **[The Franchise Marketer](https://www.franchisemarketer.co)**, a newsletter, podcast and YouTube channel for people who market franchises.
 
-**Here from a "comment the word" post?** Your skill is in the table below.
+I made [AI Marketing Skills](https://github.com/joelkleber/ai-marketing-skills): free, open-source skills for Claude and other AI agents. They're the skills I use to run marketing, shared as I build them.
 
-## Skills
+**Here from a "comment the word" post?** [Get your skill here](https://github.com/joelkleber/ai-marketing-skills#skills).
 
-| Skill | What it does | Get it |
-| --- | --- | --- |
-| [YouTube Titles & Thumbnails](https://github.com/joelkleber/youtube-title-thumbnail-skill) | Develops titles and thumbnail concepts from 100 title formats and 77 visual references, then generates the thumbnails | [Download ZIP](https://github.com/joelkleber/youtube-title-thumbnail-skill/releases/latest/download/youtube-title-thumbnail-skill.zip) |
+---
 
-## Install any skill
+## Currently
 
-1. Click **Download ZIP** for the skill you want.
-2. **Claude.ai:** upload the ZIP in Settings, under Skills.
-   **Claude Code:** extract it into `~/.claude/skills/` so you get `~/.claude/skills/<skill-name>/SKILL.md`.
-3. Start a new chat and ask Claude to use the skill.
+- Running marketing at [Jim's Group](https://www.jims.net)
+- Writing [The Franchise Marketer](https://www.franchisemarketer.co) newsletter
+- Building [AI Marketing Skills](https://github.com/joelkleber/ai-marketing-skills): new skills for marketers, added regularly
 
-Each skill's page has the exact steps and example prompts.
+---
 
-## Get new skills first
+[![joelkleber.com](https://img.shields.io/badge/joelkleber.com-4d4d4d?style=for-the-badge)](https://www.joelkleber.com)
+[![The Franchise Marketer](https://img.shields.io/badge/The_Franchise_Marketer-0a63ec?style=for-the-badge)](https://www.franchisemarketer.co)
 
-New skills go to the newsletter before anywhere else: [franchisemarketer.co](https://www.franchisemarketer.co)
+**👇 Check out my pinned repos below**
