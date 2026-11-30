@@ -18,5 +18,6 @@ I made [AI Marketing Skills](https://github.com/joelkleber/ai-marketing-skills):
 
 [![joelkleber.com](https://img.shields.io/badge/joelkleber.com-4d4d4d?style=for-the-badge)](https://www.joelkleber.com)
 [![The Franchise Marketer](https://img.shields.io/badge/The_Franchise_Marketer-0a63ec?style=for-the-badge)](https://www.franchisemarketer.co)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joelkleber)
 
 **👇 Check out my pinned repos below**
